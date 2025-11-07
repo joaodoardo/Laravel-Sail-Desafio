@@ -11,5 +11,5 @@ class Review extends Model
         return $this->belongsTo(Produto::class);
     }
 
-    protected $fillable = ['nome_usuario', 'nota', 'comentario', 'produto_id'];
+    protected $fillable = ['nome_usuario', 'nota', 'comentario'];
 }
